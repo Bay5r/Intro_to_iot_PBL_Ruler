@@ -23,24 +23,24 @@ void showDistance(float distance){  //Funtion to print distance measurments to L
     Serial.println("Too Close!");
 }
   else{  //Distance is greater than 5 regular operations commence
-    lcd.print("Distance: ");
-    lcd.setCursor(0, 1);
-    lcd.print(distance);
-    lcd.print(" cm");
-    Serial.print("Distance: ");
-    Serial.print(distance);
-    Serial.println(" cm");
+    lcd.print("Distance: ");  //Print the word Distance
+    lcd.setCursor(0, 1);  //Set the cursor of the LCD to Row 0 column 1 
+    lcd.print(distance);  //Print the variable distance 
+    lcd.print(" cm");  //Print the word cm 
+    Serial.print("Distance: ");  //Print the word Distance
+    Serial.print(distance);  //Print the variable distance
+    Serial.println(" cm");  //Print the variable distance
   
 }
 }
 
 
-void setup() {
-  lcd.begin(16,2);
-  Serial.begin(9600); 
-  lcd.clear();
-  lcd.print("Measure!");
-  delay(5000);
+void setup() {  //Setup for LCD, and Serial monitor,
+  lcd.begin(16,2);  //Set the size of the LCD
+  Serial.begin(9600); //Set baud rate of serial monitor 
+  lcd.clear();  //Clears LCD
+  lcd.print("Measure!");  //Prints the word Measure
+  delay(5000);  //Wait 5 seconds before continuing to void loop 
 }
 
 void loop() {
