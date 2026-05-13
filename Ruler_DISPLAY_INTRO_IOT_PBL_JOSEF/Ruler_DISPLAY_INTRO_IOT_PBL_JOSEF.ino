@@ -17,12 +17,12 @@ float getDistance(){  //Function to return distance measured by ultrasonic senso
 }
 
 void showDistance(float distance){  //Funtion to print distance measurments to LCD
-  lcd.clear();
-  if (distance <= 5){
+  lcd.clear(); //Clears LCD incase anything is on screen
+  if (distance <= 5){  //Distance is less than 5 print a statement
     lcd.print("Too Close!");
     Serial.println("Too Close!");
 }
-  else{
+  else{  //Distance is greater than 5 regular operations commence
     lcd.print("Distance: ");
     lcd.setCursor(0, 1);
     lcd.print(distance);
