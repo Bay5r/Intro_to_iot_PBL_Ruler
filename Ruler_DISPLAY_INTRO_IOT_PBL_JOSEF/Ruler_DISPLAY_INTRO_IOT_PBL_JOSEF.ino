@@ -43,8 +43,8 @@ void setup() {  //Setup for LCD, and Serial monitor,
   delay(5000);  //Wait 5 seconds before continuing to void loop 
 }
 
-void loop() {
-    float result = getDistance();
-    showDistance(result);
-    delay(500);
+void loop() {  //Repeats previous funtions 
+    float result = getDistance();  //Gets the measured results from getDistance funtion 
+    showDistance(result);  //Displays measured results on LCD while taking conditions as a factor 
+    delay(500);  //Delay for readablity
 }
